@@ -1,2 +1,3 @@
 (function(){var h=document.querySelector('.hd');function s(){if(h)h.classList.toggle('solid',window.scrollY>30)}s();addEventListener('scroll',s,{passive:true});
-var b=document.getElementById('sticky'),r=document.querySelector('.hero,.page-h');if(b&&r&&'IntersectionObserver'in window){new IntersectionObserver(function(e){b.classList.toggle('show',!e[0].isIntersecting)}).observe(r)}})();
+var b=document.getElementById('sticky'),r=document.querySelector('.hero,.page-h');if(b&&r&&'IntersectionObserver'in window){new IntersectionObserver(function(e){b.classList.toggle('show',!e[0].isIntersecting)}).observe(r)}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;var id=a.getAttribute('href').slice(1);var t=id&&document.getElementById(id);if(!t)return;e.preventDefault();var y=t.getBoundingClientRect().top+window.pageYOffset;try{window.scrollTo({top:y,behavior:'smooth'})}catch(x){window.scrollTo(0,y)}});})();
