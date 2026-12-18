@@ -23,7 +23,7 @@ FOOT=f'''<footer class="ft"><div class="wrap"><div class="cols"><div><h4>7-Day S
 <div><h4>Explore</h4><a href="/guide.html">The guide</a><a href="/articles/">Articles</a><a href="/faq.html">FAQ</a></div>
 <div><h4>Legal</h4><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms of sale</a><a href="/legal.html">Seller information</a></div></div>
 <p class="fine">This guide is general parenting information and is not medical or psychological advice. If you are worried about your child's health, behavior or development, please talk with your pediatrician or another qualified professional.</p></div></footer>
-<div class="sticky" id="sticky"><a class="btn" href="{BUY}">Get the guide, $9.99</a></div><script src="/site.js" defer></script></body></html>'''
+<div class="sticky" id="sticky"><a class="btn" href="{BUY}">Get the guide</a></div><script src="/site.js" defer></script></body></html>'''
 
 def page(path,title,desc,body,cur,ld=None):
     return head(title,desc,path,ld)+header(cur)+'<main id="main">'+body+'</main>'+FOOT
@@ -122,10 +122,9 @@ SCENE='''<svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-h
 <path d="M0 810 Q520 744 1020 810 T1600 786 V900 H0Z" fill="#1E0E0C"/>
 <g><rect x="676" y="716" width="104" height="58" fill="#150A08"/><polygon points="662,718 728,672 794,718" fill="#150A08"/><rect class="lampwin" x="708" y="738" width="20" height="22" fill="#FFC978"/><circle class="lampwin" cx="718" cy="749" r="46" fill="url(#sg)"/></g>
 </svg>'''
-home=f'''<section class="panel hero"><div class="bg">{SCENE}</div><div class="wrap"><h1><span class="ln"><span>Calmer evenings.</span></span><span class="ln"><span>Fewer screen</span></span><span class="ln"><span>time battles.</span></span></h1>
-<p class="lead">A gentle 7-day plan for parents of children ages 6 to 10. One step a day, and the exact words to say when you are tired and it is 7pm.</p>
-<div class="acts"><a class="btn" href="{BUY}">Get the guide, $9.99</a><a class="btn ghost" href="/guide.html">See what is inside</a></div>
-<p class="note">Instant PDF download. Read on your phone or print it. One-time payment.</p></div><a class="scroll" href="#problem" aria-label="Scroll down"></a></section>
+home=f'''<section class="panel hero"><div class="bg">{SCENE}</div><div class="wrap"><h1><span class="ln"><span>Dinner is ready.</span></span><span class="ln"><span>You have called five times.</span></span><span class="ln"><span>They still do not look up.</span></span></h1>
+<p class="lead">You know what comes next. You say "tablet off", and the evening falls apart. If this is your house too, you are not alone, and you are not doing it wrong.</p>
+<div class="acts"><a class="btn" href="#problem">Read the story</a></div></div><a class="scroll" href="#problem" aria-label="Scroll down"></a></section>
 <section class="panel p2" id="problem"><div class="bg"><video autoplay muted loop playsinline preload="metadata" poster="/media/evening-poster.jpg" aria-hidden="true"><source src="/media/evening.mp4" type="video/mp4"></video></div><div class="wrap"><p class="kicker">Sound familiar?</p><h2>You know this evening.</h2>
 <ul class="quotes"><li>You call their name five times. They do not even look up.</li><li>"Five more minutes" becomes an hour, and you are the one who has to end it.</li><li>The tablet goes off and the screaming starts. Every single time.</li><li>Afterwards you feel worn out and guilty, and wonder if you are doing something wrong.</li></ul>
 <p class="pull">You are not doing it wrong. Your child does not need another rule. They need a gentle reset.</p></div></section>
