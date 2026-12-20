@@ -24,3 +24,6 @@ Note: no keyword-volume data is available. Difficulty is a rough guess (estimate
 - Gap: big sites give lists of tips but few word-for-word scripts or a ready-to-copy agreement for ages 6-10.
 - Site claim check: FAQ "how much screen time" wording is consistent with the 2026 AAP shift (no fixed number). Not wrong. Possible improvement: mention the AAP policy explicitly. Not verified: Pinterest/TikTok trends (not searchable here).
 - Housekeeping: sitemap lastmod and article dates use one global date (LM). gen.py has one pre-existing backslash (a literal newline escape in the guide page).
+
+### 2026-12-20 (later)
+- Published 2 drafts to main. Vercel was not yet Git-connected at push time; this commit triggers the first Git-based deploy.
